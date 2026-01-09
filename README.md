@@ -34,7 +34,7 @@ This project demonstrates:
               │
               ▼
        ┌──────────────┐
-       │ Weather App  │ (Running on port 5000)
+       │ Weather App  │ (Running on port 5001) #in Apple port 5000 is used by Apple AirPlay
        └──────────────┘
 ```
 
