@@ -1,0 +1,36 @@
+# Git files
+.git
+.gitignore
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# CI/CD files
+Jenkinsfile
+docker-compose.yml
+.github/
+
+# Documentation
+README.md
+*.md
+
+# Testing
+tests/
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
